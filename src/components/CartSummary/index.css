@@ -56,16 +56,79 @@
   margin-bottom: 8px;
   outline: none;
   cursor: pointer;
+  display: block;
+  width: 100%;
+}
+.popup-content {
+  width: 90%;
+  max-width: 450px;
+  border-radius: 8px;
+  padding: 20px;
 }
 
-@media screen and (max-width: 767px) {
-  .d-sm-none {
-    display: none;
-  }
+.modal-container {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
 }
 
-@media screen and (min-width: 768px) {
-  .d-lg-none {
-    display: none;
-  }
+.payment-heading {
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-bottom: 16px;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.option-label {
+  font-size: 14px;
+  font-family: 'Roboto';
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-details {
+  background-color: #f1f5f9;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
+
+.confirm-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
+
+.confirm-button:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.success-message {
+  color: #0b69ff;
+  font-size: 18px;
+  font-family: 'Roboto';
+  text-align: center;
+  font-weight: 500;
+}
+.close-button {
+  align-self: flex-end;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
 }
